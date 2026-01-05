@@ -1,0 +1,62 @@
+name: HelperBot
+version: 1.0
+main: me.helperbot.HelperBot
+api-version: 1.16.5
+author: EplayYT
+description: Akıllı, kelimeye göre cevap bulabilen rehber botu
+
+commands:
+  basitçe_kullanım:
+   description: iletinizin başına HelperBot getirin ve yardım isteyeceğiniz kelimeyi yazın, örnek olarak HelperBot kurallar hakkında yardım istiyorum nereden kurallara bakabilirim? cevap olarak [oyuncu isminiz] kurallar /kurallar
+
+
+  yardım:
+    description: HelperBot yardim GUI (OP)
+    usage: /yardım
+    permission: helperbot.op
+
+  helpplayerlist:
+    description: Online oyuncu listesi GUI (OP)
+    usage: /helpplayerlist
+    permission: helperbot.op
+
+  market:
+    description: Market komutu
+    usage: /market
+
+  banka:
+    description: Banka komutu
+    usage: /t bank
+
+  bal:
+    description: Para bakiyesi
+    usage: /bal
+
+  pay:
+    description: Para gonderme
+    usage: /pay <oyuncu> <miktar>
+
+  claim:
+    description: Claim komutu
+    usage: /t claim
+
+  kurallar:
+    description: Kurallar
+    usage: /kurallar
+
+  site:
+    description: Site
+    usage: /site
+
+  vipbilgi:
+    description: VIP Bilgi
+    usage: /vipbilgi
+
+  map:
+    description: Harita
+    usage: /map
+
+permissions:
+  helperbot.op:
+    description: HelperBot Operatör komutları
+    default: op
